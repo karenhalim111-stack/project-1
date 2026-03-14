@@ -1,0 +1,167 @@
+<!doctype html>
+<html amp lang="id">
+<head>
+    <meta charset="utf-8">
+    <title>Layanan Game Online Terbaik - Premium Edition</title>
+    <link rel="canonical" href="">
+    <meta name="viewport" content="width=device-width,minimum-scale=1,initial-scale=1">
+    
+    <script async src="https://cdn.ampproject.org/v0.js"></script>
+
+    <style amp-boilerplate>body{-webkit-animation:-amp-start 8s steps(1,end) 0s 1 normal both;-moz-animation:-amp-start 8s steps(1,end) 0s 1 normal both;-ms-animation:-amp-start 8s steps(1,end) 0s 1 normal both;animation:-amp-start 8s steps(1,end) 0s 1 normal both}@-webkit-keyframes -amp-start{from{visibility:hidden}to{visibility:visible}}@-moz-keyframes -amp-start{from{visibility:hidden}to{visibility:visible}}@-ms-keyframes -amp-start{from{visibility:hidden}to{visibility:visible}}@-o-keyframes -amp-start{from{visibility:hidden}to{visibility:visible}}@keyframes -amp-start{from{visibility:hidden}to{visibility:visible}}</style><noscript><style amp-boilerplate>body{-webkit-animation:none;-moz-animation:none;-ms-animation:none;animation:none}</style></noscript>
+
+    <style amp-custom>
+        :root {
+            --primary-neon: #00d4ff;
+            --secondary-neon: #0051ff;
+            --accent-red: #ff3c3c;
+            --glass-bg: rgba(255, 255, 255, 0.05);
+            --text-gold: #ffd700;
+        }
+
+        body { 
+            font-family: 'Segoe UI', Roboto, sans-serif; 
+            margin: 0; 
+            /* Background mewah dengan gradasi radial */
+            background: radial-gradient(circle at center, #1a1a2e 0%, #0a0a0a 100%); 
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            color: white;
+            overflow-x: hidden;
+        }
+
+        /* --- BACKGROUND DEKORASI (ORBS) --- */
+        .bg-orb {
+            position: fixed;
+            width: 300px;
+            height: 300px;
+            border-radius: 50%;
+            filter: blur(80px);
+            z-index: 0;
+            opacity: 0.4;
+        }
+        .orb-1 { top: -100px; right: -100px; background: var(--secondary-neon); }
+        .orb-2 { bottom: -100px; left: -100px; background: var(--accent-red); }
+
+        /* --- KONTEN UTAMA (GLASSMORPHISM) --- */
+        .container { 
+            position: relative;
+            padding: 40px 25px; 
+            max-width: 420px; 
+            width: 90%;
+            background: var(--glass-bg);
+            backdrop-filter: blur(15px);
+            -webkit-backdrop-filter: blur(15px);
+            border-radius: 25px;
+            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.5), inset 0 0 1px 1px rgba(255,255,255,0.1);
+            text-align: center;
+            z-index: 1;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            animation: float 4s ease-in-out infinite;
+        }
+
+        @keyframes float {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-10px); }
+        }
+
+        .image-wrapper {
+            position: relative;
+            margin-bottom: 25px;
+            display: inline-block;
+            width: 120px;
+        }
+
+        /* Efek cahaya di belakang gambar Zeus */
+        .image-wrapper::after {
+            content: '';
+            position: absolute;
+            top: 50%; left: 50%;
+            width: 100%; height: 100%;
+            background: var(--primary-neon);
+            transform: translate(-50%, -50%);
+            filter: blur(30px);
+            opacity: 0.4;
+            z-index: -1;
+        }
+
+        h3 { 
+            font-size: 24px;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+            margin: 10px 0;
+            background: linear-gradient(to right, #fff, var(--text-gold));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        p { 
+            font-size: 15px; 
+            color: #ccc; 
+            margin-bottom: 30px;
+            line-height: 1.4;
+        }
+        
+        /* --- TOMBOL NEON --- */
+        .btn { 
+            display: block; 
+            padding: 18px; 
+            text-decoration: none; 
+            font-weight: 800; 
+            border-radius: 12px; 
+            margin-bottom: 15px;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            font-size: 14px;
+            transition: 0.3s;
+        }
+
+        .btn-login { 
+            background: linear-gradient(45deg, #ff416c, #ff4b2b);
+            color: white; 
+            box-shadow: 0 4px 15px rgba(255, 75, 43, 0.4);
+        }
+
+        .btn-reg {
+            background: transparent;
+            color: var(--primary-neon);
+            border: 2px solid var(--primary-neon);
+            box-shadow: 0 0 10px rgba(0, 212, 255, 0.2);
+        }
+
+        footer { 
+            margin-top: 25px;
+            font-size: 11px; 
+            color: rgba(255,255,255,0.4); 
+            letter-spacing: 1px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="bg-orb orb-1"></div>
+    <div class="bg-orb orb-2"></div>
+
+    <div class="container">
+        <div class="image-wrapper">
+            <amp-img src="https://wiki.smite2.com/images/SkinArt_ZeusS2_Default.jpg?e7c60"
+                     width="120" height="200" layout="intrinsic" alt="Zeus God"></amp-img>
+        </div>
+        
+        <div class="service-info">
+            <h3>⚡ Zeus Online ⚡</h3>
+            <p>Platform Game Terpercaya dengan Layanan VIP. Kemenangan Anda adalah Prioritas Kami.</p>
+            
+            <a href="https://gigatoto365.com/" class="btn btn-login">Login </a>
+            <a href="https://gigatoto365.com/register" class="btn btn-reg">Daftar Akun Baru</a>
+        </div>
+
+        <footer>
+            &copy; 2024 GIGATOTO PREMIER. ALL RIGHTS RESERVED.
+        </footer>
+    </div>
+
+</body>
+</html>
